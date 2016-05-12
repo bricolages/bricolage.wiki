@@ -12,9 +12,11 @@
 | Redshift | streaming_load | S3キューを使った間欠ロード |
 | Redshift | unload         | Redshiftバルクエクスポート（UNLOAD） |
 | MySQL    | my-export      | MySQLバルクエクスポート |
+| MySQL    | my-import      | MySQLからRedshiftへのバルクインポート |
 | TD       | td-delete      | Treasure Dataテーブルのデータ削除 |
 | TD       | td-export      | Treasure Dataからのエクスポート |
 | S3       | s3-put         | S3へのアップロード |
+| Redis    | redis-export   | RedshiftからRedisへのバルクエクスポート |
 | misc     | exec           | 任意コマンド実行 |
 | misc     | noop           | 何もせず成功または失敗する |
 | misc     | wait-file      | ファイルが作成されるか、任意の条件を満たすのを待つ |
